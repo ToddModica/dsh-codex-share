@@ -95,4 +95,4 @@ Node 20+. The only runtime dependency is `js-yaml`, used for SKILL.md frontmatte
 
 ## License
 
-MIT
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
